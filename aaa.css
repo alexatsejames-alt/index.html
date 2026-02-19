@@ -1,0 +1,53 @@
+body{
+    background-color: black;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.can{
+    background-color: rgb(32, 29, 29);
+    /* /* justify-content: center; */
+    align-items: center; */
+    width: 500px;
+    /* margin:0 auto; */
+    margin-top: 30px;
+    border-radius: 25px;
+
+}
+.pic{
+    border-radius: 50px;
+    display: flex;
+    /* /* justify-content: center; */
+    align-items: center; */
+    margin-left: 250px;
+    margin-right: auto;
+}
+.one{
+    color: white;
+    text-align: center;
+}
+.two{
+    color: rgb(187, 175, 16);
+    text-align: center;
+}
+.three{
+    color: white;
+    text-align: center;
+}
+.but1{
+    cursor: pointer;
+    background-color: rgb(32, 29, 29);
+    width: 400px;
+    color: white;
+    margin: 5px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.button { 
+    align-items: center;
+    justify-content: center;
+}

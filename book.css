@@ -1,0 +1,42 @@
+body{
+  background-color: grey;
+}
+
+.container{
+  background-color: white;
+  width: 250px;
+  height: 800px;
+  display: flex;
+}
+
+.can{
+  display: flex;
+  margin: 0px;
+  
+}
+
+.checkbox{
+  width: 206px;
+  margin: 0px;
+}
+
+.no{
+  border-radius: 9px;
+  background-color: grey;
+  width: 18px;
+  text-align: center;
+  margin-top: 17px;
+}
+
+input{
+  margin-top: 18px;
+  margin-left: 20px;
+}
+
+.container2{
+  display: inline-block;
+}
+
+li{
+  list-style: none;
+}
